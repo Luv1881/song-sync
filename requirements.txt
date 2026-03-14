@@ -1,0 +1,13 @@
+ytmusicapi>=1.8.0
+requests>=2.31.0
+fastapi>=0.110.0
+uvicorn>=0.27.0
+apscheduler>=3.10.4
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.1
+jinja2>=3.1.3
+thefuzz>=0.22.1
+python-Levenshtein>=0.25.0
+PyJWT>=2.8.0
+cryptography>=42.0.0

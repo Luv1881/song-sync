@@ -1,0 +1,23 @@
+services:
+  sync:
+    build: .
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./oauth.json:/app/oauth.json:ro
+      - ./AuthKey.p8:/app/AuthKey.p8:ro
+    restart: unless-stopped
+
+  dashboard:
+    build: .
+    command: ["python", "main.py", "--server"]
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./oauth.json:/app/oauth.json:ro
+      - ./AuthKey.p8:/app/AuthKey.p8:ro
+    restart: unless-stopped

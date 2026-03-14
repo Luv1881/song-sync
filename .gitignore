@@ -1,0 +1,11 @@
+.env
+*.p8
+oauth.json
+headers.json
+data/*.db
+logs/*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+SETUP.md
